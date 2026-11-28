@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="技術部 GitHub Pages 測試頁。部署已成功。">
+  <title>技術部 GitHub Pages 測試頁</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1c2430;
+      --muted: #5c6778;
+      --line: rgba(28, 36, 48, 0.08);
+      --card: rgba(255, 255, 255, 0.86);
+      --accent: #0f6e56;
+      --accent-soft: #e7f5f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: "PingFang TC", "Noto Sans CJK TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 420px at 12% -10%, #d9f3ea 0%, transparent 60%),
+        radial-gradient(700px 380px at 100% 0%, #e7eefc 0%, transparent 55%),
+        linear-gradient(180deg, #f7f8f6 0%, #eef2ef 100%);
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(640px, calc(100% - 32px));
+      margin: 12vh auto 48px;
+      padding: 40px 36px 32px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 18px 50px rgba(28, 36, 48, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 4px 10px 4px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 6vw, 40px);
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .lead {
+      margin: 0;
+      font-size: 18px;
+      color: var(--muted);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin: 28px 0 0;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .meta strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    @media (max-width: 520px) {
+      main {
+        margin-top: 32px;
+        padding: 28px 22px 22px;
+        border-radius: 16px;
+      }
+
+      .lead {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="mark"><span class="dot" aria-hidden="true"></span>部署成功</p>
+    <h1>技術部 GitHub Pages 測試頁</h1>
+    <p class="lead">GitHub Pages 已正常提供這個頁面，部署測試完成。</p>
+    <p class="meta">
+      <span>日期 <strong>2026-11-28</strong></span>
+      <span>來源 <strong>main / 根目錄</strong></span>
+    </p>
+  </main>
+</body>
+</html>
